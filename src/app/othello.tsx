@@ -98,7 +98,7 @@ export default function Othello() {
 
   return (
     <div className="flex flex-col items-center gap-4 p-8">
-      <h1 className="text-3xl font-bold">オセロゲーム</h1>
+      <h1 className="text-3xl font-bold">オセロゲーム２</h1>
 
       <div className="flex gap-8 items-center">
         <div className={`text-lg ${currentPlayer === 1 ? 'font-bold' : ''}`}>
